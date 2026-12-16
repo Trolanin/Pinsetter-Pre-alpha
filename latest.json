@@ -1,0 +1,29 @@
+{
+ "version": "2026.12.16-1557",
+ "notes": "First test build (Drop 2 playtest fixes)",
+ "gzip": true,
+ "sha256": "0201694b41b687819b713ef7965f9aa1fc8409b04727692fbc144bf70de1f085",
+ "parts": [
+  {
+   "url": "https://raw.githubusercontent.com/Trolanin/pinsetter-builds/build-2026.12.16-1557/game.gz.part00",
+   "size": 45000000
+  },
+  {
+   "url": "https://raw.githubusercontent.com/Trolanin/pinsetter-builds/build-2026.12.16-1557/game.gz.part01",
+   "size": 45000000
+  },
+  {
+   "url": "https://raw.githubusercontent.com/Trolanin/pinsetter-builds/build-2026.12.16-1557/game.gz.part02",
+   "size": 45000000
+  },
+  {
+   "url": "https://raw.githubusercontent.com/Trolanin/pinsetter-builds/build-2026.12.16-1557/game.gz.part03",
+   "size": 31758263
+  }
+ ],
+ "launcher": {
+  "version": 1,
+  "url": "https://raw.githubusercontent.com/Trolanin/pinsetter-builds/main/Play-Pinsetter.exe",
+  "sha256": "92802ebc3c13dd4f29a154c7b92471ee32c681eba710dfa90b0a94385f49d17d"
+ }
+}
