@@ -1,24 +1,24 @@
 {
- "version": "2026.12.16-1557",
- "notes": "First test build (Drop 2 playtest fixes)",
+ "version": "prealpha 1.10",
+ "notes": "Reacting pins (Explosive, Live, Split) now go off only when your ball knocks them down; chaining a whole field is a late build of Ledger unlocks. Curve bends twice as hard, pins fall slower, lower quotas, new throw cameras (key C), a scorecard after each round.",
  "gzip": true,
- "sha256": "0201694b41b687819b713ef7965f9aa1fc8409b04727692fbc144bf70de1f085",
+ "sha256": "80b1f5011076b170f7f8732888393cefc1f937fe29ccb5e7200cb67153d9537b",
  "parts": [
   {
-   "url": "https://raw.githubusercontent.com/Trolanin/pinsetter-builds/build-2026.12.16-1557/game.gz.part00",
+   "url": "https://raw.githubusercontent.com/Trolanin/Pinsetter-Pre-alpha/build-prealpha-1.10/game.gz.part00",
    "size": 45000000
   },
   {
-   "url": "https://raw.githubusercontent.com/Trolanin/pinsetter-builds/build-2026.12.16-1557/game.gz.part01",
+   "url": "https://raw.githubusercontent.com/Trolanin/Pinsetter-Pre-alpha/build-prealpha-1.10/game.gz.part01",
    "size": 45000000
   },
   {
-   "url": "https://raw.githubusercontent.com/Trolanin/pinsetter-builds/build-2026.12.16-1557/game.gz.part02",
+   "url": "https://raw.githubusercontent.com/Trolanin/Pinsetter-Pre-alpha/build-prealpha-1.10/game.gz.part02",
    "size": 45000000
   },
   {
-   "url": "https://raw.githubusercontent.com/Trolanin/pinsetter-builds/build-2026.12.16-1557/game.gz.part03",
-   "size": 31758263
+   "url": "https://raw.githubusercontent.com/Trolanin/Pinsetter-Pre-alpha/build-prealpha-1.10/game.gz.part03",
+   "size": 31970381
   }
  ],
  "launcher": {
